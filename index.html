@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zero Pin | তোমার শান্তি পরিধান করো</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bangla:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-content">
+      <h1 class="logo">🖤 Zero Pin</h1>
+      <nav class="nav">
+        <a href="#about">সম্পর্কে</a>
+        <a href="#products">পণ্য</a>
+        <a href="#order">অর্ডার</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-card">
+      <div class="profile-pic">
+        <img src="/photo/logo.jpg" alt="Zero Pin Logo">
+      </div>
+      <h1 class="brand-name">Zero Pin</h1>
+      <p class="tagline">তোমার শান্তি পরিধান করো। আত্মবিশ্বাস হারিও না।</p>
+      <a href="#products" class="btn">কালেকশন দেখুন</a>
+    </div>
+  </section>
+
+  <!-- সম্পর্কে -->
+  <section id="about" class="about container">
+    <h2>Zero Pin সম্পর্কে</h2>
+    <p>
+      Zero Pin একটি আধুনিক টি-শার্ট ব্র্যান্ড — সরলতা, আত্মবিশ্বাস ও মানসিক শান্তিকে গুরুত্ব দিয়ে তৈরি।  
+      আমাদের প্রতিটি ডিজাইন তোমার পোশাকে এনে দেয় শক্তি, উদ্দেশ্য ও নিজস্বতার অনুভূতি।
+    </p>
+  </section>
+
+  <!-- পণ্য -->
+  <section id="products" class="products">
+    <div class="container">
+      <h2>আমাদের টি-শার্ট কালেকশন</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="/photo/khilafa white.jpg" alt="ক্লাসিক সাদা টি">
+          <h3>ক্লাসিক সাদা টি</h3>
+          <p>নরম। মিনিমাল। প্রতিদিনের আরাম।</p>
+          <p class="price">৳ ২৯০</p>
+          <a href="#order" class="btn small">অর্ডার করুন</a>
+        </div>
+
+        <div class="product-card">
+          <img src="/photo/9 11 gry.jpg" alt="Zero Calm সংস্করণ">
+          <h3>Zero Calm সংস্করণ</h3>
+          <p>শান্ত নকশা, দৃঢ় উপস্থিতি।</p>
+          <p class="price">৳ ২৯০</p>
+          <a href="#order" class="btn small">অর্ডার করুন</a>
+        </div>
+
+        <div class="product-card">
+          <img src="/photo/black.jpg" alt="black khilafa">
+          <h3>khilafah</h3>
+          <p> আত্মবিশ্বাসে ভরা।</p>
+          <p class="price">৳ ২৯০</p>
+          <a href="#order" class="btn small">অর্ডার করুন</a>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- অর্ডার ফর্ম -->
+<section id="order" class="order container">
+  <h2>আপনার অর্ডার দিন</h2>
+
+  <!-- Formspree Form -->
+  <form action="https://formspree.io/f/xzzakpvq" method="POST">
+    <input type="text" name="name" placeholder="পুরো নাম" required>
+    <input type="tel" name="phone" placeholder="ফোন নম্বর" required>
+    <input type="text" name="address" placeholder="ঠিকানা" required>
+
+    <select name="size" required>
+      <option value="">সাইজ নির্বাচন করুন</option>
+      <option value="S">S</option>
+      <option value="M">M</option>
+      <option value="L">L</option>
+      <option value="XL">XL</option>
+    </select>
+
+    <select name="color" required>
+      <option value="">রঙ নির্বাচন করুন</option>
+      <option value="সাদা">সাদা</option>
+      <option value="কালো">কালো</option>
+      <option value="গ্রে">গ্রে</option>
+    </select>
+
+    <button type="submit" class="btn full">অর্ডার সাবমিট করুন</button>
+  </form>
+
+  <p id="form-status" style="text-align:center; margin-top:15px; color:#00c896;"></p>
+</section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="social">
+      <a href="#">ফেসবুক</a>
+      <a href="#">ইনস্টাগ্রাম</a>
+    </div>
+    <p>©2025 Created By IMRAN AL FARABI | All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

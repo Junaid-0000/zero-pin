@@ -1,0 +1,328 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Noto Sans Bangla", sans-serif;
+  background-color: #91c2f03a;
+  color: #333;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Container */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Header */
+.header {
+  background: #b5deee;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.nav a {
+  margin-left: 20px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  color: #000;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(to bottom, #f9f9f9, #fff);
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero-card {
+  display: inline-block;
+  background: #ecf7fa00;
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  max-width: 420px;
+}
+
+.profile-pic {
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid #eee;
+}
+
+.profile-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.brand-name {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.tagline {
+  color: #666;
+  margin: 10px 0 20px;
+}
+
+.btn {
+  display: inline-block;
+  background: #000;
+  color: #fff;
+  padding: 10px 24px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #333;
+}
+
+.btn.small {
+  padding: 8px 18px;
+  font-size: 0.9rem;
+}
+
+.btn.full {
+  width: 100%;
+}
+
+/* About */
+.about {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.about h2 {
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+}
+
+/* Products */
+.products {
+  background: #f6f6f6;
+  padding: 80px 20px;
+}
+
+.products h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+}
+
+.product-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.price {
+  font-weight: bold;
+  margin: 10px 0;
+  color: #222;
+}
+
+/* Order Form */
+.order {
+  padding: 80px 20px;
+}
+
+.order h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 24px;
+}
+
+form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+form input,
+form select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+/* Footer */
+.footer {
+  background: #f0f0f0;
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.social {
+  margin-bottom: 10px;
+}
+
+.social a {
+  margin: 0 10px;
+  color: #555;
+  transition: 0.3s;
+}
+
+.social a:hover {
+  color: #000;
+}
+
+/* হেডার স্ক্রল ইফেক্ট */
+.header.scrolled {
+  background: #fff;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+/* Popup Style */
+.popup {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  background: #000;
+  color: #fff;
+  padding: 16px 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  font-size: 0.95rem;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: popupShow 0.4s forwards;
+  z-index: 9999;
+}
+
+.popup.hide {
+  animation: popupHide 0.4s forwards;
+}
+
+@keyframes popupShow {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes popupHide {
+  to {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+}
+
+/* ==========================
+   📱 Responsive Design
+========================== */
+
+/* ট্যাবলেট */
+@media (max-width: 900px) {
+  .header-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .nav {
+    margin-top: 10px;
+  }
+  .hero {
+    padding: 60px 20px;
+  }
+  .brand-name {
+    font-size: 1.8rem;
+  }
+}
+
+/* মোবাইল */
+@media (max-width: 600px) {
+  .hero-card {
+    padding: 24px 20px;
+    width: 100%;
+  }
+
+  .brand-name {
+    font-size: 1.6rem;
+  }
+
+  .tagline {
+    font-size: 0.95rem;
+  }
+
+  .btn {
+    padding: 8px 18px;
+    font-size: 0.9rem;
+  }
+
+  .product-card img {
+    height: 220px;
+  }
+
+  form {
+    padding: 20px;
+  }
+
+  .popup {
+    right: 20px;
+    bottom: 20px;
+    font-size: 0.85rem;
+    padding: 12px 18px;
+  }
+}
